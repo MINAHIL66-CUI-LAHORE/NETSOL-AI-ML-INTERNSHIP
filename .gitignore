@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model files (downloaded or generated when running)
+input.txt
+*.pt
+*.pth
+*.bin
+*.ckpt
+
+# Secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
