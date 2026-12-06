@@ -83,7 +83,7 @@ It has learnt the structure of a play (character names, line breaks, dialogue) a
 
 - [x] **Task 01:** GPT from scratch
 - [ ] **Task 02:** Ontologies (group project)
-- [ ] More tasks as the internship continues
+
 
 <br>
 
