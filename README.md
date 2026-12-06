@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="NETSOL AI/ML Internship: Building AI from the ground up" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=NETSOL%20AI%2FML%20Internship&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Building%20AI%20from%20the%20ground%20up&descAlignY=58&descSize=18" width="100%" alt="NETSOL AI/ML Internship" />
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -117,5 +117,6 @@ Or open any notebook directly in **Google Colab**. No setup needed.
 
 **Minahil** · AI/ML Intern at NETSOL Technologies
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f2027,50:203a43,100:2c5364&section=footer" width="100%" alt="" />
 
 </div>
